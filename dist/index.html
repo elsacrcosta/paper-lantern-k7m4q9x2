@@ -1,0 +1,736 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#173f46">
+  <meta name="description" content="Londres em Família 2026 — guia e diário ilustrado da nossa viagem.">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="googlebot" content="noindex, nofollow, noarchive">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Londres 2026">
+  <title>Londres em Família 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%23f4ead7'/%3E%3Cpath d='M19 13h26v40H19z' fill='%239b2e2e' stroke='%23334d53' stroke-width='3'/%3E%3Cpath d='M16 20h32M25 13V8h14v5M25 29h14v12H25z' fill='none' stroke='%23fffaf0' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="assets/app-icon-192.png">
+  <link rel="stylesheet" href="styles.css?v=34">
+</head>
+<body>
+  <div class="paper-noise" aria-hidden="true"></div>
+
+  <main class="app-shell">
+    <section id="cover" class="screen cover active" aria-labelledby="cover-title">
+      <img class="cover-art" src="assets/london-watercolor.webp" alt="Ilustração em aguarela de Londres no Natal, com Big Ben, London Eye, autocarro vermelho e cabine telefónica">
+      <div class="cover-shade"></div>
+      <div class="cover-copy">
+        <span class="eyebrow">23 — 28 dezembro 2026</span>
+        <h1 id="cover-title"><span>Londres</span> em Família <b>2026</b></h1>
+        <p>O nosso Natal na cidade de Sua Majestade</p>
+        <button class="primary" data-go="home">Começar a aventura <span aria-hidden="true">→</span></button>
+      </div>
+    </section>
+
+    <section id="home" class="screen home" aria-labelledby="home-title">
+      <header class="topbar">
+        <button class="round-button" data-go="cover" aria-label="Voltar à capa">←</button>
+        <div>
+          <p class="kicker">A nossa aventura</p>
+          <h2 id="home-title">Londres em Família</h2>
+        </div>
+      </header>
+
+      <article class="countdown-card">
+        <div>
+          <span class="mini-label" id="countdown-label">Até fazermos as malas</span>
+          <strong id="countdown">—</strong>
+          <span class="soft-note" id="countdown-note">O Natal está quase a chegar</span>
+        </div>
+        <div class="stamp" aria-hidden="true">LONDON<br><b>2026</b></div>
+      </article>
+
+      <section class="today-card" aria-label="Próximo dia da viagem">
+        <div class="today-date"><b id="home-day-number">23</b><span id="home-day-month">DEZ</span></div>
+        <div class="today-copy">
+          <span class="mini-label" id="home-day-label">Dia 1 · Chegada</span>
+          <h3 id="home-day-title">Westminster à nossa espera</h3>
+          <p id="home-day-summary">Gatwick · Victoria · Big Ben</p>
+        </div>
+        <button class="arrow-button" id="home-day-button" data-go="day" data-trip-day="1" aria-label="Abrir o itinerário do Dia 1">→</button>
+      </section>
+
+      <div class="section-heading">
+        <div><span class="script">Explorar</span><h3>A nossa viagem</h3></div>
+        <button class="text-button" id="toggle-all">Ver tudo</button>
+      </div>
+
+      <nav class="card-grid" aria-label="Áreas da viagem">
+        <button class="nav-card feature" data-go="day"><span class="line-icon"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 28s8-8.2 8-15a8 8 0 1 0-16 0c0 6.8 8 15 8 15z"/><circle cx="16" cy="13" r="3"/></svg></span><b>Itinerário</b><small>6 dias de aventura</small></button>
+        <button class="nav-card" data-go="food"><span class="line-icon"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 5v9M6 5v6a3 3 0 0 0 6 0V5M9 14v13M21 5c-3 2-4 6-4 10h4v12M21 5v10"/></svg></span><b>Onde comer</b><small>Os sabores de Londres</small></button>
+        <button class="nav-card extra" data-go="markets"><span class="line-icon"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3l5 7h-3l6 8h-5l5 7H8l5-7H8l6-8h-3zM16 25v4"/><circle cx="13" cy="13" r="1"/><circle cx="19" cy="18" r="1"/></svg></span><b>Mercados</b><small>Luzes e Natal</small></button>
+        <button class="nav-card extra" data-go="checklist"><span class="line-icon">✓</span><b>Checklist</b><small>Tudo pronto?</small></button>
+        <button class="nav-card" data-go="weather"><span class="line-icon">☁</span><b>Meteorologia</b><small>Previsão e roupa</small></button>
+        <button class="nav-card" data-go="info"><span class="line-icon">i</span><b>Informações úteis</b><small>O essencial à mão</small></button>
+        <button class="nav-card extra" data-go="share"><span class="line-icon">⌁</span><b>Partilhar</b><small>QR code da família</small></button>
+        <button class="nav-card photo-home-card" data-go="photos"><span class="line-icon"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 10h6l2-3h6l2 3h6v16H5z"/><circle cx="16" cy="18" r="5"/></svg></span><b>As minhas fotografias</b><small>O desafio de cada telemóvel</small></button>
+        <button class="nav-card mystery-home" data-go="mystery"><span class="line-icon"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 24h22M8 23a8 8 0 0 1 16 0M16 12V8M13 8h6"/></svg></span><span><b>Mistérios à Mesa</b><small>Refeições secretas e sobremesas</small></span></button>
+      </nav>
+
+      <nav class="bottom-nav" aria-label="Navegação principal">
+        <button class="selected" data-go="home"><span>⌂</span>Início</button>
+        <button data-go="day"><span>▣</span>Itinerário</button>
+        <button data-go="food"><span>♧</span>Comer</button>
+        <button data-go="info"><span>i</span>Útil</button>
+      </nav>
+    </section>
+
+    <section id="day" class="screen day" aria-labelledby="day-title">
+      <header class="day-hero">
+        <div class="topbar overlay-bar">
+          <button class="round-button light" data-go="home" aria-label="Voltar ao início">←</button>
+          <span>Itinerário</span>
+          <button class="round-button light" aria-label="Guardar este dia">♡</button>
+        </div>
+        <div class="day-art" role="img" aria-label="Aguarela de Londres no inverno"></div>
+        <div class="day-heading">
+          <span class="ribbon" id="day-ribbon">DIA 1</span>
+          <p id="day-date">Quarta-feira · 23 dezembro</p>
+          <h2 id="day-title">Olá, Londres!</h2>
+        </div>
+      </header>
+
+      <div class="day-content">
+        <nav class="day-selector" id="day-selector" aria-label="Escolher o dia da viagem"></nav>
+
+        <div class="weather-row">
+          <div><span class="weather-icon">❄</span><b id="day-theme">Inverno</b><small id="day-clothes">Casaco quente</small></div>
+          <div><span>↝</span><b id="day-distance">4,9 km</b><small id="day-distance-label">Percurso a pé</small></div>
+          <div><span>▣</span><b id="day-stop-count">11 paragens</b><small id="day-stop-note">Até chegarmos a casa</small></div>
+        </div>
+
+        <section class="journey-section">
+          <div class="section-heading compact"><div><span class="script">O plano</span><h3 id="route-heading">Roteiro do dia</h3></div><span class="day-pill" id="day-pill">11 paragens</span></div>
+          <ol class="timeline" id="timeline"></ol>
+        </section>
+
+        <section class="discover-section">
+          <div class="section-heading compact"><div><span class="script">Descobrir</span><h3>Curiosidades e lugares</h3></div><span class="day-pill" id="discover-source">Da revista</span></div>
+          <div class="discover-grid" id="discover-grid"></div>
+        </section>
+
+        <section class="tip-card">
+          <span class="tip-mark">?</span>
+          <div><span class="script">Sabias que...</span><p id="day-tip">O nome oficial do Big Ben pertence apenas ao sino. A torre chama-se Elizabeth Tower.</p></div>
+        </section>
+
+        <section class="mission-card">
+          <div><span class="mini-label">Missão do dia</span><h3 id="mission-title">O primeiro postal da viagem</h3><p id="mission-copy">Fotografem a família com o Big Ben ao fundo.</p></div>
+          <button id="mission-button">Aceitar missão</button>
+        </section>
+      </div>
+
+      <nav class="bottom-nav" aria-label="Navegação principal">
+        <button data-go="home"><span>⌂</span>Início</button>
+        <button class="selected" data-go="day"><span>▣</span>Itinerário</button>
+        <button data-go="maps"><span>⌖</span>Mapa</button>
+        <button data-go="diary"><span>♡</span>Diário</button>
+      </nav>
+    </section>
+
+    <section id="maps" class="screen utility-screen" aria-labelledby="maps-title">
+      <header class="utility-hero maps-hero">
+        <div class="topbar overlay-bar">
+          <button class="round-button light" data-go="home" aria-label="Voltar ao início">←</button>
+          <span>Itinerário</span>
+          <span class="header-mark" aria-hidden="true">▣</span>
+        </div>
+        <div class="utility-heading">
+          <span class="eyebrow">O orientador da nossa viagem</span>
+          <h2 id="maps-title">O plano, dia a dia</h2>
+          <p>Paragens, deslocações e tudo o que precisamos de saber pelo caminho.</p>
+        </div>
+      </header>
+
+      <div class="utility-content">
+        <nav class="day-selector" id="map-day-selector" aria-label="Escolher o itinerário do dia"></nav>
+        <section class="map-paper" aria-live="polite">
+          <div class="map-paper-head">
+            <div><span class="mini-label" id="map-day-label">Dia 1</span><h3 id="map-day-title">Olá, Londres!</h3></div>
+            <span class="map-distance" id="map-distance">4,9 km a pé</span>
+          </div>
+          <div class="map-route" id="map-route"></div>
+          <a class="map-route-button" id="map-route-button" target="_blank" rel="noopener">Abrir percurso público no Maps ↗</a>
+          <p class="privacy-note">As moradas de “Casa” e “Casa da Catinha” ficam apenas neste telemóvel e podem ser configuradas nas Informações Úteis.</p>
+        </section>
+
+        <section class="day-pack-card" aria-label="Mochila do dia">
+          <div class="day-pack-heading"><span aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M10 13V10a6 6 0 0 1 12 0v3M11 11h10c2 0 3 1 3 3v13H8V14c0-2 1-3 3-3zM11 18h10v6H11zM5 17v8M27 17v8"/></svg></span><div><small>Antes de sair</small><h3>Mochila do dia</h3></div></div>
+          <p>Powerbank <i>•</i> cabo <i>•</i> guarda-chuva <i>•</i> água <i>•</i> lenços <i>•</i> medicamentos necessários <i>•</i> snack <i>•</i> cartão/contactless</p>
+        </section>
+
+        <section class="discover-section map-discover-section" id="map-discover-section">
+          <div class="section-heading compact"><div><span class="script">Descobrir</span><h3>Curiosidades e lugares</h3></div></div>
+          <div class="discover-grid" id="map-discover-grid"></div>
+        </section>
+
+        <section class="tip-card map-tip-card">
+          <span class="tip-mark">?</span><div><span class="script">Sabias que...</span><p id="map-day-tip"></p></div>
+        </section>
+
+        <section class="mission-card map-mission-card">
+          <div><span class="mini-label">Missão do dia</span><h3 id="map-mission-title"></h3><p id="map-mission-copy"></p></div>
+          <button id="map-mission-button">Aceitar missão</button>
+        </section>
+      </div>
+
+      <nav class="bottom-nav" aria-label="Navegação principal">
+        <button data-go="home"><span>⌂</span>Início</button>
+        <button class="selected" data-go="day"><span>▣</span>Itinerário</button>
+        <button data-go="food"><span>♧</span>Comer</button>
+        <button data-go="info"><span>i</span>Útil</button>
+      </nav>
+    </section>
+
+    <section id="checklist" class="screen utility-screen" aria-labelledby="checklist-title">
+      <header class="utility-hero checklist-hero">
+        <div class="topbar overlay-bar">
+          <button class="round-button light" data-go="home" aria-label="Voltar ao início">←</button>
+          <span>Checklist</span>
+          <span class="header-mark" aria-hidden="true">✓</span>
+        </div>
+        <div class="utility-heading">
+          <span class="eyebrow">Antes de partir</span>
+          <h2 id="checklist-title">Tudo pronto?</h2>
+          <p>A lista fica guardada neste telemóvel.</p>
+        </div>
+      </header>
+
+      <div class="utility-content checklist-content">
+        <section class="progress-card" aria-label="Progresso da checklist">
+          <div><span class="mini-label">Preparação da viagem</span><strong id="checklist-progress-text">0 de 0</strong></div>
+          <div class="progress-track"><span id="checklist-progress-bar"></span></div>
+        </section>
+        <div id="checklist-groups"></div>
+      </div>
+
+      <nav class="bottom-nav" aria-label="Navegação principal">
+        <button data-go="home"><span>⌂</span>Início</button>
+        <button data-go="day"><span>▣</span>Itinerário</button>
+        <button data-go="maps"><span>⌖</span>Mapa</button>
+        <button class="selected" data-go="checklist"><span>✓</span>Checklist</button>
+      </nav>
+    </section>
+
+    <section id="share" class="screen utility-screen" aria-labelledby="share-title">
+      <header class="utility-hero share-hero">
+        <div class="topbar overlay-bar">
+          <button class="round-button light" data-go="home" aria-label="Voltar ao início">←</button>
+          <span>Partilhar</span>
+          <span class="header-mark" aria-hidden="true">⌁</span>
+        </div>
+        <div class="utility-heading">
+          <span class="eyebrow">A aventura em todos os telemóveis</span>
+          <h2 id="share-title">Juntar a família</h2>
+          <p>Digitalizar, abrir e guardar no ecrã principal.</p>
+        </div>
+      </header>
+
+      <div class="utility-content share-content">
+        <section class="qr-card">
+          <div class="qr-heading"><span class="script">Londres em Família</span><h3>Digitaliza este código</h3><p>Aponta a câmara do telemóvel para o QR code e abre a ligação.</p></div>
+          <div class="qr-frame"><img src="assets/qrcode-family-trips.png" alt="QR code para abrir Londres em Família 2026"></div>
+          <button id="copy-app-link" type="button">Copiar ligação</button>
+          <small>O QR code continuará válido quando a aplicação for atualizada.</small>
+        </section>
+
+        <div class="install-heading"><span class="script">Fica como uma app</span><h3>Guardar no telemóvel</h3></div>
+        <div class="install-guides">
+          <article><div class="phone-badge">i</div><div><b>iPhone</b><ol><li>Abrir a ligação no Safari.</li><li>Tocar em Partilhar.</li><li>Escolher “Adicionar ao ecrã principal”.</li></ol></div></article>
+          <article><div class="phone-badge">A</div><div><b>Android</b><ol><li>Abrir a ligação no Chrome.</li><li>Abrir o menu do navegador.</li><li>Escolher “Instalar app” ou “Adicionar ao ecrã principal”.</li></ol></div></article>
+        </div>
+
+        <section class="share-privacy">
+          <span>◇</span><div><b>O que fica privado?</b><p>A morada de Casa, os favoritos e a checklist permanecem apenas no telemóvel onde foram guardados. Não são enviados para o site nem partilhados automaticamente.</p></div>
+        </section>
+        <a class="open-app-link" href="https://elsacrcosta.github.io/paper-lantern-k7m4q9x2/">Abrir a ligação da família ↗</a>
+      </div>
+
+      <nav class="bottom-nav" aria-label="Navegação principal">
+        <button data-go="home"><span>⌂</span>Início</button><button data-go="day"><span>▣</span>Itinerário</button><button data-go="info"><span>i</span>Útil</button><button class="selected" data-go="share"><span>⌁</span>Partilhar</button>
+      </nav>
+    </section>
+
+    <section id="weather" class="screen utility-screen" aria-labelledby="weather-title">
+      <header class="utility-hero weather-hero">
+        <div class="topbar overlay-bar">
+          <button class="round-button light" data-go="home" aria-label="Voltar ao início">←</button>
+          <span>Meteorologia</span>
+          <span class="header-mark" aria-hidden="true">☁</span>
+        </div>
+        <div class="utility-heading">
+          <span class="eyebrow">Londres, dia a dia</span>
+          <h2 id="weather-title">Tempo e roupa</h2>
+        </div>
+      </header>
+
+      <div class="utility-content weather-content">
+        <section class="forecast-status" id="forecast-status" aria-live="polite"><span>☁</span><div><b>A preparar a previsão</b><p>Estamos a verificar quando ficará disponível.</p></div></section>
+        <div class="weather-days" id="weather-days"></div>
+        <section class="winter-clothes">
+          <span class="script">Para dezembro</span><h3>Vestir por camadas</h3>
+          <div class="clothes-grid">
+            <article><span>1</span><b>Base confortável</b><small>Camisola respirável e meias quentes.</small></article>
+            <article><span>2</span><b>Camada quente</b><small>Camisola de lã ou polar.</small></article>
+            <article><span>3</span><b>Proteção</b><small>Casaco impermeável, cachecol, gorro e luvas.</small></article>
+          </div>
+        </section>
+        <a class="official-weather-link" target="_blank" rel="noopener" href="https://weather.metoffice.gov.uk/forecast/gcpvj0v07?searchLocation=london">Abrir previsão oficial do Met Office ↗</a>
+        <p class="weather-source">A previsão automática é indicativa. Confirmar sempre no Met Office antes de sair.</p>
+      </div>
+
+      <nav class="bottom-nav" aria-label="Navegação principal">
+        <button data-go="home"><span>⌂</span>Início</button><button data-go="day"><span>▣</span>Itinerário</button><button data-go="maps"><span>⌖</span>Mapa</button><button class="selected" data-go="weather"><span>☁</span>Tempo</button>
+      </nav>
+    </section>
+
+    <section id="info" class="screen utility-screen" aria-labelledby="info-title">
+      <header class="utility-hero info-hero">
+        <div class="topbar overlay-bar">
+          <button class="round-button light" data-go="home" aria-label="Voltar ao início">←</button>
+          <span>Informações úteis</span>
+          <span class="header-mark info-mark" aria-hidden="true">i</span>
+        </div>
+        <div class="utility-heading">
+          <span class="eyebrow">O essencial sempre à mão</span>
+          <h2 id="info-title">Antes e durante</h2>
+          <p>Documentos, contactos e pequenos detalhes que fazem diferença.</p>
+        </div>
+      </header>
+
+      <div class="utility-content info-content">
+        <div class="quick-info-grid">
+          <article><span>£</span><div><b>Moeda</b><small>Libra esterlina · GBP</small></div></article>
+          <article><span>◷</span><div><b>Hora</b><small>Igual a Portugal continental em dezembro</small></div></article>
+        </div>
+
+        <section class="private-address-card">
+          <div class="private-address-head"><span>⌂</span><div><b>Morada de Casa</b><small>Guardada apenas neste telemóvel</small></div></div>
+          <p>Introduz a morada da casa em Londres para que os botões “Casa” abram sempre o destino correto no Maps.</p>
+          <label for="home-address">Morada completa</label>
+          <div class="private-address-form"><input id="home-address" autocomplete="street-address" placeholder="Introduzir morada"><button id="save-home-address" type="button">Guardar</button></div>
+          <small id="home-address-status">Ainda não configurada neste telemóvel.</small>
+        </section>
+
+        <section class="private-address-card catinha-address-card">
+          <div class="private-address-head"><span>⌂</span><div><b>Casa da Catinha</b><small>Guardada apenas neste telemóvel</small></div></div>
+          <p>Introduz a morada da Casa da Catinha para que as paragens e os percursos abram o destino correto no Maps.</p>
+          <label for="catinha-address">Morada completa</label>
+          <div class="private-address-form"><input id="catinha-address" autocomplete="street-address" placeholder="Introduzir morada"><button id="save-catinha-address" type="button">Guardar</button></div>
+          <small id="catinha-address-status">Ainda não configurada neste telemóvel.</small>
+        </section>
+
+        <div class="info-section-title"><span class="script">Se precisarmos</span><h3>Contactos importantes</h3></div>
+        <div class="emergency-list">
+          <article class="emergency-primary"><span>!</span><div><b>Emergência</b><small>Polícia, ambulância ou bombeiros</small></div><a href="tel:999">999</a><a href="tel:112">112</a></article>
+          <article><span>+</span><div><b>NHS 111</b><small>Ajuda médica urgente, mas sem risco de vida</small></div><a href="tel:111">111</a></article>
+          <article><span>◇</span><div><b>Polícia</b><small>Situações sem emergência</small></div><a href="tel:101">101</a></article>
+        </div>
+
+        <div class="info-section-title"><span class="script">Lembretes</span><h3>Antes de sair de casa</h3></div>
+        <div class="reminder-list">
+          <article><span>✓</span><p>Descarregar mapas offline e manter uma powerbank carregada.</p></article>
+          <article><span>✓</span><p>Usar sempre o mesmo cartão ou dispositivo nos transportes.</p></article>
+          <article><span>✓</span><p>Confirmar transportes e aberturas no próprio dia, sobretudo no período do Natal.</p></article>
+        </div>
+
+        <div class="official-links">
+          <a target="_blank" rel="noopener" href="https://www.gov.uk/eta/apply"><span>◇</span><div><b>Pedir ETA</b><small>Serviço oficial GOV.UK</small></div><strong>↗</strong></a>
+          <a target="_blank" rel="noopener" href="https://111.nhs.uk/"><span>+</span><div><b>NHS 111 online</b><small>Ajuda médica não emergente</small></div><strong>↗</strong></a>
+          <a target="_blank" rel="noopener" href="https://tfl.gov.uk/plan-a-journey/"><span>⌖</span><div><b>Planear viagem</b><small>Informação atual do TfL</small></div><strong>↗</strong></a>
+          <a target="_blank" rel="noopener" href="https://www.southernrailway.com/journey/gatwick-airport-to-london-victoria"><span>▣</span><div><b>Southern</b><small>Gatwick ↔ Victoria</small></div><strong>↗</strong></a>
+          <a target="_blank" rel="noopener" href="https://www.southeasternrailway.co.uk/"><span>▣</span><div><b>Southeastern</b><small>Charing Cross ↔ Kidbrooke</small></div><strong>↗</strong></a>
+        </div>
+        <section class="eta-card">
+          <div class="eta-top"><span>IMPORTANTE</span><strong>Antes da viagem</strong></div>
+          <h3>Passaporte válido + ETA</h3>
+          <p>Viajantes portugueses precisam normalmente de passaporte válido e de uma autorização eletrónica de viagem para visitar o Reino Unido. A ETA fica ligada ao passaporte utilizado no pedido.</p>
+          <a target="_blank" rel="noopener" href="https://www.gov.uk/guidance/visiting-the-uk-as-an-eu-eea-or-swiss-citizen">Confirmar requisitos oficiais ↗</a>
+        </section>
+        <p class="info-updated">Informação verificada em setembro de 2026. Reconfirmar os requisitos oficiais antes da partida.</p>
+      </div>
+
+      <nav class="bottom-nav" aria-label="Navegação principal">
+        <button data-go="home"><span>⌂</span>Início</button><button data-go="day"><span>▣</span>Itinerário</button><button data-go="weather"><span>☁</span>Tempo</button><button class="selected" data-go="info"><span>i</span>Útil</button>
+      </nav>
+    </section>
+
+    <section id="food" class="screen utility-screen" aria-labelledby="food-title">
+      <header class="utility-hero food-hero">
+        <div class="topbar overlay-bar">
+          <button class="round-button light" data-go="home" aria-label="Voltar ao início">←</button>
+          <span>Onde comer</span>
+          <span class="header-mark" aria-hidden="true">♧</span>
+        </div>
+        <div class="utility-heading">
+          <span class="eyebrow">Sabores de Londres</span>
+          <h2 id="food-title">Comer bem, sem complicar</h2>
+          <p>Refeições quentes, mercados e soluções rápidas para os dias de passeio.</p>
+        </div>
+      </header>
+
+      <div class="utility-content food-content">
+        <section class="food-feature">
+          <div class="food-feature-top"><span class="food-symbol">わ</span><span class="food-tag">Escolha da família</span></div>
+          <h3>Wasabi Sushi &amp; Bento</h3>
+          <p>Sushi, ramen e caixas quentes. O chicken katsu curry é uma opção prática para uma refeição quente; existem também escolhas vegetarianas e vegan.</p>
+          <div class="food-actions">
+            <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Wasabi+Sushi+%26+Bento+London">Encontrar no Maps ↗</a>
+            <button class="food-favourite" data-food="wasabi" aria-label="Guardar Wasabi nos favoritos">♡</button>
+          </div>
+        </section>
+
+        <section class="meal-deal-card">
+          <span class="script">A solução económica</span>
+          <h3>Meal deal</h3>
+          <p>Nos supermercados, procura os produtos assinalados para formar uma refeição rápida:</p>
+          <div class="meal-formula">
+            <div><span>1</span><b>Principal</b><small>Sande, wrap, salada, massa ou sushi</small></div>
+            <strong>+</strong>
+            <div><span>2</span><b>Bebida</b><small>Água, sumo ou outra opção incluída</small></div>
+            <strong>+</strong>
+            <div><span>3</span><b>Snack</b><small>Fruta, batatas, barra ou doce</small></div>
+          </div>
+          <p class="meal-tip">Confirma sempre o autocolante ou a etiqueta da promoção: nem todos os produtos entram no conjunto e os preços podem mudar.</p>
+        </section>
+
+        <div class="section-heading food-heading"><div><span class="script">Rápido e económico</span><h3>Onde procurar meal deals</h3></div></div>
+        <div class="shop-grid">
+          <article><span class="shop-mark tesco">T</span><h4>Tesco Express</h4><p>Principal + bebida + snack. Costuma ter sandes, wraps, saladas e sushi.</p><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Tesco+Express+London">Encontrar ↗</a></article>
+          <article><span class="shop-mark sainsburys">S</span><h4>Sainsbury's Local</h4><p>Principal + snack + bebida, com alternativas vegetarianas e opções leves.</p><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Sainsburys+Local+London">Encontrar ↗</a></article>
+          <article><span class="shop-mark coop">Co-op</span><h4>Co-op Food</h4><p>Principal + acompanhamento + bebida. Uma solução simples para levar.</p><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Co-op+Food+London">Encontrar ↗</a></article>
+        </div>
+
+        <div class="section-heading food-heading"><div><span class="script">Pelo caminho</span><h3>Paragens com sabor</h3></div></div>
+        <div class="food-list">
+          <article><div><span class="food-day">DIA 2</span><h4>Camden Market</h4><p>Street food de vários países — ideal para cada pessoa escolher uma coisa diferente.</p></div><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Camden+Market+food+stalls">↗</a></article>
+          <article class="food-closed"><div><span class="food-day">DIA 5 · FECHADO</span><h4>Borough Market</h4><p>Fecha a 27 de dezembro de 2026. Mantemos a passagem exterior e depois escolhemos uma alternativa para comer.</p></div><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Borough+Market+London">↗</a></article>
+          <article><div><span class="food-day">DIA 5</span><h4>Chinatown</h4><p>Restaurantes asiáticos, pastelarias e a missão de experimentar algo novo.</p></div><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Chinatown+London+restaurants">↗</a></article>
+          <article><div><span class="food-day">DIA 6</span><h4>Portobello Road</h4><p>Cafés e pequenas paragens para um almoço leve no último passeio.</p></div><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Portobello+Road+cafes">↗</a></article>
+        </div>
+      </div>
+
+      <nav class="bottom-nav" aria-label="Navegação principal">
+        <button data-go="home"><span>⌂</span>Início</button>
+        <button data-go="day"><span>▣</span>Itinerário</button>
+        <button data-go="maps"><span>⌖</span>Mapa</button>
+        <button class="selected" data-go="food"><span>♧</span>Comer</button>
+      </nav>
+    </section>
+
+    <section id="transport" class="screen utility-screen" aria-labelledby="transport-title">
+      <header class="utility-hero transport-hero">
+        <div class="topbar overlay-bar">
+          <button class="round-button light" data-go="home" aria-label="Voltar ao início">←</button>
+          <span>Transportes</span>
+          <span class="header-mark" aria-hidden="true">◇</span>
+        </div>
+        <div class="utility-heading">
+          <span class="eyebrow">Movermo-nos em Londres</span>
+          <h2 id="transport-title">O caminho, sem complicar</h2>
+          <p>Os troços principais de cada dia e as regras que convém ter à mão.</p>
+        </div>
+      </header>
+
+      <div class="utility-content transport-content">
+        <nav class="day-selector" id="transport-day-selector" aria-label="Escolher os transportes do dia"></nav>
+
+        <section class="transport-day-card" aria-live="polite">
+          <div class="transport-day-head"><div><span class="mini-label" id="transport-day-label">Dia 1</span><h3 id="transport-day-title">Olá, Londres!</h3></div><span id="transport-day-count">4 troços</span></div>
+          <div class="transport-steps" id="transport-steps"></div>
+          <a class="transport-plan-button" target="_blank" rel="noopener" href="https://tfl.gov.uk/plan-a-journey/">Confirmar percurso no TfL ↗</a>
+        </section>
+
+        <section class="pay-card">
+          <span class="script">Como pagar</span>
+          <h3>Contactless ou Oyster</h3>
+          <div class="pay-rules">
+            <article><span>1</span><div><b>Um por pessoa</b><p>Cada viajante precisa do seu próprio cartão, Oyster ou dispositivo.</p></div></article>
+            <article><span>2</span><div><b>Usar sempre o mesmo</b><p>Não entrar com o telemóvel e sair com o relógio ou cartão.</p></div></article>
+            <article><span>3</span><div><b>Metro e comboio</b><p>Validar à entrada e novamente à saída.</p></div></article>
+            <article><span>4</span><div><b>Autocarro</b><p>Validar apenas quando se entra.</p></div></article>
+          </div>
+          <a target="_blank" rel="noopener" href="https://tfl.gov.uk/fares/ways-to-pay/pay-as-you-go">Ver informação oficial ↗</a>
+        </section>
+
+        <section class="christmas-travel-card">
+          <span class="christmas-mark">✦</span>
+          <div><span class="mini-label">Especial Natal</span><h3>Confirmar antes de sair</h3><p>O Dia 3 foi planeado sem transportes. Para 24, 26 e 27 de dezembro, confirmar alterações e serviços reduzidos no TfL Go no próprio dia.</p></div>
+        </section>
+
+        <div class="transport-tools">
+          <a target="_blank" rel="noopener" href="https://tfl.gov.uk/maps_/tfl-go"><span>⌖</span><div><b>TfL Go</b><small>Rotas e estado em tempo real</small></div><strong>↗</strong></a>
+          <a target="_blank" rel="noopener" href="https://www.southernrailway.com/journey/gatwick-airport-to-london-victoria"><span>▣</span><div><b>Southern</b><small>Gatwick ↔ Victoria</small></div><strong>↗</strong></a>
+          <a target="_blank" rel="noopener" href="https://www.southeasternrailway.co.uk/"><span>▣</span><div><b>Southeastern</b><small>Charing Cross ↔ Kidbrooke</small></div><strong>↗</strong></a>
+        </div>
+      </div>
+
+      <nav class="bottom-nav" aria-label="Navegação principal">
+        <button data-go="home"><span>⌂</span>Início</button>
+        <button data-go="day"><span>▣</span>Itinerário</button>
+        <button data-go="maps"><span>⌖</span>Mapa</button>
+        <button class="selected" data-go="transport"><span>◇</span>Transportes</button>
+      </nav>
+    </section>
+
+    <section id="photos" class="screen utility-screen" aria-labelledby="photos-title">
+      <header class="utility-hero photos-hero">
+        <div class="topbar overlay-bar">
+          <button class="round-button light" data-go="home" aria-label="Voltar ao início">←</button>
+          <span>As minhas fotografias</span>
+          <span class="header-mark" aria-hidden="true"><svg class="camera-icon" viewBox="0 0 24 24"><path d="M4.5 7.5h3l1.4-2h6.2l1.4 2h3A1.5 1.5 0 0 1 21 9v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 18V9a1.5 1.5 0 0 1 1.5-1.5Z"/><circle cx="12" cy="13" r="3.5"/></svg></span>
+        </div>
+        <div class="utility-heading">
+          <span class="eyebrow">O meu desafio da viagem</span>
+          <h2 id="photos-title">As fotografias deste telemóvel</h2>
+          <p>Cada paragem pode guardar uma perspetiva diferente de Londres.</p>
+        </div>
+      </header>
+
+      <div class="utility-content photos-content">
+        <nav class="day-selector" id="photo-day-selector" aria-label="Escolher o álbum do dia"></nav>
+
+        <section class="photo-mission">
+          <span class="photo-mission-icon"><svg class="camera-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 7.5h3l1.4-2h6.2l1.4 2h3A1.5 1.5 0 0 1 21 9v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 18V9a1.5 1.5 0 0 1 1.5-1.5Z"/><circle cx="12" cy="13" r="3.5"/></svg></span>
+          <div><span class="mini-label">Fotografia obrigatória</span><h3 id="photo-mission-title">O primeiro postal</h3><p id="photo-mission-copy">A família com o Big Ben ao fundo.</p></div>
+        </section>
+
+        <div class="album-heading">
+          <div><span class="script">Memórias</span><h3 id="album-title">Álbum do Dia 1</h3></div>
+          <span id="album-count">0 fotografias</span>
+        </div>
+
+        <section class="photo-empty" id="photo-empty">
+          <span><svg class="camera-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 7.5h3l1.4-2h6.2l1.4 2h3A1.5 1.5 0 0 1 21 9v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 18V9a1.5 1.5 0 0 1 1.5-1.5Z"/><circle cx="12" cy="13" r="3.5"/></svg></span>
+          <h3>A primeira fotografia espera por nós</h3>
+          <p>Podes começar o álbum agora ou adicionar as fotografias durante a viagem.</p>
+        </section>
+        <div class="photo-groups" id="photo-groups"></div>
+
+        <div class="photo-capture-actions">
+          <button class="photo-take-button" id="photo-take-button" type="button"><svg class="camera-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 7.5h3l1.4-2h6.2l1.4 2h3A1.5 1.5 0 0 1 21 9v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 18V9a1.5 1.5 0 0 1 1.5-1.5Z"/><circle cx="12" cy="13" r="3.5"/></svg> Tirar fotografia</button>
+          <button class="photo-pick-button" id="photo-pick-button" type="button"><span>＋</span> Escolher da galeria</button>
+        </div>
+        <input id="album-camera-input" class="photo-input" type="file" accept="image/*" capture="environment" tabindex="-1" aria-hidden="true">
+        <input id="photo-input" class="photo-input" type="file" accept="image/*" multiple tabindex="-1" aria-hidden="true">
+
+        <section class="photo-export-card">
+          <div><span class="mini-label">No final da viagem</span><h3>Levar todas as fotografias</h3><p>Cria um ficheiro organizado por dia e local, pronto para guardar ou enviar.</p></div>
+          <button id="photo-export-all" type="button">Guardar todas em ZIP</button>
+          <small id="photo-total-count">Ainda não há fotografias neste telemóvel.</small>
+        </section>
+        <p class="photo-privacy">As fotografias ficam apenas neste telemóvel e neste navegador. Exporta-as antes de apagar a aplicação ou os dados do navegador.</p>
+      </div>
+
+      <nav class="bottom-nav" aria-label="Navegação principal">
+        <button data-go="home"><span>⌂</span>Início</button>
+        <button data-go="day"><span>▣</span>Itinerário</button>
+        <button data-go="maps"><span>⌖</span>Mapa</button>
+        <button class="selected" data-go="photos"><span>▤</span>Fotos</button>
+      </nav>
+    </section>
+
+    <section id="markets" class="screen utility-screen" aria-labelledby="markets-title">
+      <header class="utility-hero markets-hero">
+        <div class="topbar overlay-bar">
+          <button class="round-button light" data-go="home" aria-label="Voltar ao início">←</button>
+          <span>Mercados de Natal</span>
+          <span class="header-mark" aria-hidden="true">✦</span>
+        </div>
+        <div class="utility-heading">
+          <span class="eyebrow">Luzes, bancas e cheirinho a Natal</span>
+          <h2 id="markets-title">Natal pelo caminho</h2>
+          <p>Os mercados e ambientes natalícios que já fazem parte do nosso roteiro.</p>
+        </div>
+      </header>
+
+      <div class="utility-content markets-content">
+        <section class="market-intro">
+          <span class="market-intro-mark">✦</span>
+          <div><span class="mini-label">Sem corridas</span><h3>Quase tudo já fica no caminho</h3><p>Guardámos aqui as melhores paragens por dia. Os horários e programas de 2026 serão confirmados mais perto da viagem.</p></div>
+        </section>
+
+        <section class="market-alert">
+          <span>!</span>
+          <div><b>Borough Market fechado no Dia 5</b><p>O calendário oficial indica encerramento a 27 de dezembro. Podemos passar pelo exterior, mas precisamos de escolher outra opção para a refeição.</p></div>
+          <a target="_blank" rel="noopener" href="https://boroughmarket.org.uk/events/bank-holiday-opening-times/">Fonte oficial ↗</a>
+        </section>
+
+        <div class="market-section-heading"><div><span class="script">Já no nosso roteiro</span><h3>Encontramos pelo caminho</h3></div><span>7 paragens</span></div>
+        <div class="market-list" id="market-list">
+          <article class="market-card" data-market="southbank">
+            <div class="market-card-top"><span class="market-day">DIA 1</span><span class="market-status on-route">No caminho</span></div>
+            <h3>Southbank Winter Market</h3><p>Chalés junto ao Tamisa, comida reconfortante, doces e presentes — mesmo ao lado da London Eye.</p>
+            <div class="market-actions"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Southbank+Centre+Winter+Market">Maps ↗</a><a target="_blank" rel="noopener" href="https://www.southbankcentre.co.uk/events/winter/">Site oficial ↗</a><button class="market-save" aria-label="Guardar Southbank Winter Market">♡</button></div>
+          </article>
+          <article class="market-card" data-market="trafalgar">
+            <div class="market-card-top"><span class="market-day">DIA 1</span><span class="market-status on-route">No caminho</span></div>
+            <h3>Trafalgar Square</h3><p>A grande árvore oferecida pela Noruega, cânticos e pequenas bancas num dos cenários mais natalícios da cidade.</p>
+            <div class="market-actions"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Trafalgar+Square+Christmas+Market">Maps ↗</a><a target="_blank" rel="noopener" href="https://www.visitlondon.com/things-to-do/whats-on/christmas/best-christmas-markets-in-london">Guia oficial ↗</a><button class="market-save" aria-label="Guardar Trafalgar Square">♡</button></div>
+          </article>
+          <article class="market-card" data-market="camden">
+            <div class="market-card-top"><span class="market-day">DIA 2</span><span class="market-status on-route">No caminho</span></div>
+            <h3>Camden Market</h3><p>Ambiente alternativo, street food, artesanato e presentes fora do comum para a véspera de Natal.</p>
+            <div class="market-actions"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Camden+Market+London">Maps ↗</a><a target="_blank" rel="noopener" href="https://camdenmarket.com/">Site oficial ↗</a><button class="market-save" aria-label="Guardar Camden Market">♡</button></div>
+          </article>
+          <article class="market-card" data-market="greenwich">
+            <div class="market-card-top"><span class="market-day">DIA 4</span><span class="market-status on-route">No caminho</span></div>
+            <h3>Greenwich Market</h3><p>Artesanato, comida e luzes de Natal a poucos passos do Cutty Sark. Uma paragem acolhedora no início do passeio.</p>
+            <div class="market-actions"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Greenwich+Market+London">Maps ↗</a><a target="_blank" rel="noopener" href="https://greenwichmarket.london/visit-us/">Site oficial ↗</a><button class="market-save" aria-label="Guardar Greenwich Market">♡</button></div>
+          </article>
+          <article class="market-card unavailable" data-market="borough">
+            <div class="market-card-top"><span class="market-day">DIA 5</span><span class="market-status closed">Fechado</span></div>
+            <h3>Borough Market</h3><p>Estará fechado neste dia. Podemos ver o edifício pelo exterior e escolher depois uma alternativa para comer.</p>
+            <div class="market-actions"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Borough+Market+London">Maps ↗</a><a target="_blank" rel="noopener" href="https://boroughmarket.org.uk/events/bank-holiday-opening-times/">Site oficial ↗</a></div>
+          </article>
+          <article class="market-card" data-market="covent-garden">
+            <div class="market-card-top"><span class="market-day">DIA 5</span><span class="market-status on-route">No caminho</span></div>
+            <h3>Covent Garden</h3><p>A árvore gigante, sinos, bolas decorativas e milhares de luzes — um dos momentos mais elegantes do Natal londrino.</p>
+            <div class="market-actions"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Covent+Garden+London">Maps ↗</a><a target="_blank" rel="noopener" href="https://www.coventgarden.london/event/covent-garden-lights-switch-on">Site oficial ↗</a><button class="market-save" aria-label="Guardar Covent Garden">♡</button></div>
+          </article>
+          <article class="market-card" data-market="leicester-square">
+            <div class="market-card-top"><span class="market-day">DIA 5</span><span class="market-status on-route">No caminho</span></div>
+            <h3>Leicester Square</h3><p>Pequenas cabanas no coração do West End, doces e ambiente festivo antes de seguirmos para as luzes.</p>
+            <div class="market-actions"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Leicester+Square+Christmas+Market">Maps ↗</a><a target="_blank" rel="noopener" href="https://www.visitlondon.com/things-to-do/whats-on/christmas/best-christmas-markets-in-london">Guia oficial ↗</a><button class="market-save" aria-label="Guardar Leicester Square">♡</button></div>
+          </article>
+        </div>
+
+        <p class="market-update-note">Última verificação: setembro de 2026. Antes da viagem, voltamos a confirmar datas, acessos e reservas nos sites oficiais.</p>
+      </div>
+
+      <nav class="bottom-nav" aria-label="Navegação principal">
+        <button data-go="home"><span>⌂</span>Início</button>
+        <button data-go="day"><span>▣</span>Itinerário</button>
+        <button data-go="maps"><span>⌖</span>Mapa</button>
+        <button class="selected" data-go="markets"><span>✦</span>Mercados</button>
+      </nav>
+    </section>
+
+    <section id="mystery" class="screen utility-screen" aria-labelledby="mystery-title">
+      <header class="utility-hero mystery-hero">
+        <div class="topbar overlay-bar">
+          <button class="round-button light" data-go="home" aria-label="Voltar ao início">←</button>
+          <span>Mistérios à Mesa</span>
+          <span class="header-mark" aria-hidden="true">⌁</span>
+        </div>
+        <div class="utility-heading">
+          <span class="eyebrow">Um Natal entre duas tradições</span>
+          <h2 id="mystery-title">Quem consegue adivinhar?</h2>
+          <p>Histórias de Inglaterra, Portugal e da nossa família.</p>
+        </div>
+      </header>
+
+      <div class="utility-content mystery-content">
+        <section class="mystery-intro">
+          <span class="mystery-intro-mark" aria-hidden="true">?</span>
+          <div><p>Leiam cada pista, guardem os vossos palpites e descubram as respostas quando os nossos chefs servirem a refeição.</p></div>
+        </section>
+
+        <nav class="mystery-tabs" aria-label="Escolher tipo de mistério">
+          <button class="active" type="button" data-mystery-tab="meals" aria-pressed="true">Refeições</button>
+          <button type="button" data-mystery-tab="desserts" aria-pressed="false">Sobremesas</button>
+        </nav>
+
+        <section class="mystery-panel active" id="meal-mysteries" data-mystery-panel="meals" aria-labelledby="meal-mystery-heading">
+          <div class="mystery-section-heading"><div><span class="script">Por data</span><h3 id="meal-mystery-heading">O mistério de cada refeição</h3></div><strong id="meal-progress">0 / 6</strong></div>
+          <p class="mystery-section-copy">Cada pista abre automaticamente no respetivo dia. No dia 25 há um mistério ao almoço e outro ao jantar.</p>
+          <div class="mystery-list" id="meal-mystery-list"></div>
+        </section>
+
+        <section class="mystery-panel" id="dessert-mysteries" data-mystery-panel="desserts" aria-labelledby="dessert-mystery-heading" hidden>
+          <div class="mystery-section-heading"><div><span class="script">A mesa doce</span><h3 id="dessert-mystery-heading">Portugal, Inglaterra e família</h3></div><strong id="dessert-progress">0 / 10</strong></div>
+          <p class="mystery-section-copy">Dez doces, dez mistérios e uma mesa cheia de pistas. A partir de 23 de dezembro, o desafio fica todo servido.</p>
+          <div class="mystery-list" id="dessert-mystery-list"></div>
+        </section>
+
+        <p class="mystery-privacy">Os palpites ficam guardados apenas neste telemóvel.</p>
+      </div>
+
+      <nav class="bottom-nav" aria-label="Navegação principal">
+        <button data-go="home"><span>⌂</span>Início</button>
+        <button data-go="day"><span>▣</span>Itinerário</button>
+        <button data-go="food"><span>♧</span>Comer</button>
+        <button class="selected" data-go="mystery"><span>?</span>Mistérios</button>
+      </nav>
+    </section>
+
+    <section id="diary" class="screen utility-screen" aria-labelledby="diary-title">
+      <header class="utility-hero diary-hero">
+        <div class="topbar overlay-bar">
+          <button class="round-button light" data-go="home" aria-label="Voltar ao início">←</button>
+          <span>Diário da Família</span>
+          <span class="header-mark" aria-hidden="true">♡</span>
+        </div>
+        <div class="utility-heading">
+          <span class="eyebrow">Histórias que ficam</span>
+          <h2 id="diary-title">O nosso diário</h2>
+          <p>Cada pessoa pode guardar aqui o que não quer esquecer.</p>
+        </div>
+      </header>
+
+      <div class="utility-content diary-content">
+        <nav class="day-selector" id="diary-day-selector" aria-label="Escolher o diário do dia"></nav>
+
+        <form class="diary-editor" id="diary-form">
+          <div class="diary-editor-head">
+            <div><span class="script">Nova memória</span><h3 id="diary-day-title">Dia 1 · Olá, Londres!</h3></div>
+            <span class="diary-lock" aria-label="Guardado apenas neste dispositivo">⌁</span>
+          </div>
+          <label class="field-label" for="diary-author">Quem está a escrever?</label>
+          <input id="diary-author" class="diary-author" maxlength="30" placeholder="O teu nome" autocomplete="name" required>
+
+          <fieldset class="mood-picker">
+            <legend>Como foi este momento?</legend>
+            <label><input type="radio" name="diary-mood" value="Feliz" checked><span>☺</span><small>Feliz</small></label>
+            <label><input type="radio" name="diary-mood" value="Aventura"><span>✦</span><small>Aventura</small></label>
+            <label><input type="radio" name="diary-mood" value="Mágico"><span>★</span><small>Mágico</small></label>
+            <label><input type="radio" name="diary-mood" value="Cansado"><span>☾</span><small>Cansado</small></label>
+          </fieldset>
+
+          <label class="field-label" for="diary-text">O que queremos recordar?</label>
+          <textarea id="diary-text" maxlength="1200" rows="6" placeholder="Hoje aconteceu uma coisa que nunca vamos esquecer…" required></textarea>
+          <div class="diary-form-bottom"><small id="diary-character-count">0 / 1200</small><button type="submit">Guardar memória</button></div>
+        </form>
+
+        <div class="diary-list-heading">
+          <div><span class="script">Memórias do dia</span><h3>Escrito pela família</h3></div>
+          <span id="diary-count">0 entradas</span>
+        </div>
+        <section class="diary-empty" id="diary-empty"><span>♡</span><h3>Este dia ainda é uma página em branco</h3><p>A primeira memória pode ser escrita antes, durante ou depois da aventura.</p></section>
+        <div class="diary-entries" id="diary-entries"></div>
+        <p class="diary-privacy">As memórias ficam guardadas apenas neste dispositivo e neste navegador.</p>
+      </div>
+
+      <nav class="bottom-nav" aria-label="Navegação principal">
+        <button data-go="home"><span>⌂</span>Início</button>
+        <button data-go="day"><span>▣</span>Itinerário</button>
+        <button data-go="maps"><span>⌖</span>Mapa</button>
+        <button class="selected" data-go="diary"><span>♡</span>Diário</button>
+      </nav>
+    </section>
+  </main>
+
+  <aside class="test-mode-panel" id="test-mode-panel" hidden aria-label="Modo de teste">
+    <div><strong>Modo de teste</strong><span id="test-mode-label">A simular o Dia 1</span></div>
+    <nav id="test-day-buttons" aria-label="Simular dia da viagem"></nav>
+    <a href="./">Sair</a>
+  </aside>
+
+  <input id="stop-photo-input" class="photo-input" type="file" accept="image/*" capture="environment" tabindex="-1" aria-hidden="true">
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js?v=34"></script>
+</body>
+</html>

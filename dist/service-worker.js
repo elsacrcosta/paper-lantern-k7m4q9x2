@@ -1,0 +1,24 @@
+const CACHE_NAME = 'family-trips-v34';
+const APP_SHELL = ['./', './index.html', './styles.css?v=34', './app.js?v=34', './manifest.webmanifest', './assets/london-watercolor.webp', './assets/london-christmas-street-v1.webp', './assets/app-icon-192.png', './assets/app-icon-512.png', './assets/qrcode-family-trips.png'];
+const OFFLINE_PAGE = new URL('./index.html', self.location.href).href;
+
+self.addEventListener('install', event => {
+  event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_SHELL)).then(() => self.skipWaiting()));
+});
+
+self.addEventListener('activate', event => {
+  event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(key => key !== CACHE_NAME).map(key => caches.delete(key)))).then(() => self.clients.claim()));
+});
+
+self.addEventListener('fetch', event => {
+  if (event.request.method !== 'GET' || new URL(event.request.url).origin !== self.location.origin) return;
+  if (event.request.mode === 'navigate') {
+    event.respondWith(fetch(event.request).then(response => {
+      const copy = response.clone();
+      caches.open(CACHE_NAME).then(cache => cache.put(OFFLINE_PAGE, copy));
+      return response;
+    }).catch(() => caches.match(OFFLINE_PAGE)));
+    return;
+  }
+  event.respondWith(caches.match(event.request).then(cached => cached || fetch(event.request)));
+});
