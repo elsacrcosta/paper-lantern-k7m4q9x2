@@ -989,8 +989,19 @@ function openStopCamera(button) {
     stopIndex: Number(button.dataset.photoStop),
     stopName: button.dataset.photoName
   };
-  document.querySelector('#stop-photo-input').click();
+  document.querySelector('#stop-photo-choice-name').textContent = pendingPhotoContext.stopName;
+  document.querySelector('#stop-photo-choice').showModal();
 }
+
+document.querySelector('#stop-photo-choice').addEventListener('click', event => {
+  const source = event.target.closest('[data-photo-source]')?.dataset.photoSource;
+  if (!source) return;
+  document.querySelector('#stop-photo-choice').close();
+  if (source === 'cancel') { pendingPhotoContext = null; return; }
+  document.querySelector(source === 'camera' ? '#stop-photo-input' : '#stop-gallery-input').click();
+});
+
+document.querySelector('#stop-photo-choice').addEventListener('cancel', () => { pendingPhotoContext = null; });
 
 document.querySelector('#timeline').addEventListener('click', event => {
   const photoButton = event.target.closest('.stop-photo-button');
@@ -1099,11 +1110,11 @@ async function handlePhotoSelection(input, context) {
   }
 }
 
-document.querySelector('#stop-photo-input').addEventListener('change', async event => {
+['#stop-photo-input', '#stop-gallery-input'].forEach(selector => document.querySelector(selector).addEventListener('change', async event => {
   const context = pendingPhotoContext;
   pendingPhotoContext = null;
   if (context) await handlePhotoSelection(event.target, context);
-});
+}));
 
 document.querySelector('#photo-take-button').addEventListener('click', () => {
   document.querySelector('#album-camera-input').click();
@@ -1517,5 +1528,6 @@ document.querySelectorAll('.screen[id] .header-mark').forEach(icon => {
 });
 
 if ('serviceWorker' in navigator) {
-  window.addEventListener('load', () => navigator.serviceWorker.register('./service-worker.js?v=34').catch(() => {}));
+  window.addEventListener('load', () => navigator.serviceWorker.register('./service-worker.js?v=35').catch(() => {}));
 }
+
