@@ -1122,3 +1122,7 @@ body {
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; scroll-behavior: auto !important; transition-duration: .01ms !important; }
 }
+.photo-choice { border: 1px solid #c5b28f; border-radius: 20px; background: #fffaf0; color: #173f46; padding: 22px; width: min(340px, 85vw); }
+.photo-choice::backdrop { background: rgba(15,35,38,.5); }
+.photo-choice button { display: block; width: 100%; margin-top: 10px; padding: 12px; border: 1px solid #c5b28f; border-radius: 12px; background: #f0e5d2; color: #173f46; font: inherit; cursor: pointer; }
+
