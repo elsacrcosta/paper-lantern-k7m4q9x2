@@ -1,5 +1,5 @@
-const CACHE_NAME = 'family-trips-v34';
-const APP_SHELL = ['./', './index.html', './styles.css?v=34', './app.js?v=34', './manifest.webmanifest', './assets/london-watercolor.webp', './assets/london-christmas-street-v1.webp', './assets/app-icon-192.png', './assets/app-icon-512.png', './assets/qrcode-family-trips.png'];
+const CACHE_NAME = 'family-trips-v35';
+const APP_SHELL = ['./', './index.html', './styles.css?v=35', './app.js?v=35', './manifest.webmanifest', './assets/london-watercolor.webp', './assets/london-christmas-street-v1.webp', './assets/app-icon-192.png', './assets/app-icon-512.png', './assets/qrcode-family-trips.png'];
 const OFFLINE_PAGE = new URL('./index.html', self.location.href).href;
 
 self.addEventListener('install', event => {
@@ -22,3 +22,4 @@ self.addEventListener('fetch', event => {
   }
   event.respondWith(caches.match(event.request).then(cached => cached || fetch(event.request)));
 });
+
